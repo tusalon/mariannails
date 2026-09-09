@@ -1,0 +1,22 @@
+{
+  "name": "Mariannails",
+  "short_name": "Mariannails",
+  "description": "Uñas y belleza - Tu espacio de cuidado personal",
+  "start_url": "/mariannails/",
+  "scope": "/mariannails/",
+  "display": "standalone",
+  "background_color": "#ec4899",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "/mariannails/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/mariannails/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
